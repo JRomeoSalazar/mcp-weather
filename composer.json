@@ -1,0 +1,25 @@
+{
+    "name": "jorge/mcp-weather",
+    "description": "Weather MCP Server",
+    "type": "project",
+    "require": {
+        "mcp/sdk": "dev-main",
+        "guzzlehttp/guzzle": "8.0.x-dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Jorge\\McpWeather\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Jorge Romeo"
+        }
+    ],
+    "minimum-stability": "dev",
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    }
+}
